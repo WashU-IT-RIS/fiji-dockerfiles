@@ -10,6 +10,7 @@ FROM ghcr.io/washu-it-ris/novnc:rocky9.2
 
 # Define maintainer.
 LABEL maintainer="japrewit@wustl.edu"
+LABEL org.opencontainers.image.source="https://github.com/WashU-IT-RIS/fiji-dockerfiles"
 
 # Install OpenJDK 8 for Fiji
 USER root
